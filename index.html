@@ -14,7 +14,6 @@
     </section>
 
     <form id="todoForm" class="input-row">
-      <button type="submit" id="addBtn" class="btn btn-add">إضافة</button>
       <input
         type="text"
         id="taskInput"
@@ -22,18 +21,19 @@
         placeholder="ما المهمة التي تريد إنجازها؟"
         autocomplete="off"
       />
+      <button type="submit" id="addBtn" class="btn btn-add">إضافة</button>
     </form>
 
     <section class="controls-row" aria-label="أدوات التصفية والإدارة">
+      <div class="filters-group">
+        <button type="button" class="btn btn-filter active" data-filter="all">الكل</button>
+        <button type="button" class="btn btn-filter" data-filter="active">النشطة</button>
+        <button type="button" class="btn btn-filter" data-filter="completed">المكتملة</button>
+      </div>
+
       <button type="button" id="clearCompletedBtn" class="btn btn-danger">
         حذف المكتملة
       </button>
-
-      <div class="filters-group">
-        <button type="button" class="btn btn-filter active" data-filter="all">الكل</button>
-        <button type="button" class="btn-filter btn" data-filter="active">النشطة</button>
-        <button type="button" class="btn-filter btn" data-filter="completed">المكتملة</button>
-      </div>
     </section>
 
     <section id="tasksArea" class="tasks-area">

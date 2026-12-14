@@ -39,12 +39,14 @@ body {
 
 .input-row {
   display: flex;
+  align-items: stretch;
   gap: 14px;
   margin-bottom: 14px;
 }
 
 .task-input {
   flex: 1;
+  min-width: 0;
   background-color: #161926;
   border: 1px solid #2a3046;
   border-radius: 10px;
@@ -70,6 +72,7 @@ body {
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
   transition: filter 0.15s ease, transform 0.08s ease, background-color 0.15s ease;
 }
 
@@ -97,15 +100,9 @@ body {
   flex-wrap: wrap;
 }
 
-.btn-danger {
-  background-color: #3a171f;
-  color: #f87171;
-  border: 1px solid #632230;
-  padding: 8px 16px;
-}
-
 .filters-group {
   display: flex;
+  align-items: center;
   gap: 8px;
 }
 
@@ -120,6 +117,13 @@ body {
   background-color: #eab308;
   color: #11131a;
   border-color: #eab308;
+}
+
+.btn-danger {
+  background-color: #3a171f;
+  color: #f87171;
+  border: 1px solid #632230;
+  padding: 8px 16px;
 }
 
 .tasks-area {
